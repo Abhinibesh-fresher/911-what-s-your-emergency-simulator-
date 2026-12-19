@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>911 Dispatch</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0a0f1c"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head><body>
+<div id="menu"><div class="mwrap"><div class="live">● LINES OPEN</div><h1>911</h1><h2>DISPATCH</h2><p>Answer the calls. Send the units. Save the city.</p>
+<button class="mb" id="m-cont" data-c="#2b6fe0"><b>CONTINUE</b><small>No saved game</small></button>
+<button class="mb" id="m-new" data-c="#e03030"><b>NEW GAME</b><small>Start a new career from Day 1</small></button>
+<button class="mb" id="m-set" data-c="#8aa"><b>SETTINGS</b><small>Volume, save, install</small></button>
+<button class="mb" id="m-stat" data-c="#34c27a"><b>STATISTICS</b><small>Career performance</small></button>
+<button class="mb" id="m-ach" data-c="#f0b429"><b>ACHIEVEMENTS</b><small id="achc"></small></button>
+<button class="mb" id="m-exit" data-c="#e0508a"><b>EXIT</b><small>Close the dispatch centre</small></button>
+<div class="ver">v1.0 · OFFLINE EDITION</div></div></div>
+<div id="game" hidden>
+<div id="top"><div class="tl"><b>NORTHPORT · DISPATCH MAP</b><small><span id="ncall"></span> · <span id="nun"></span> · <span id="wx"></span></small></div>
+<div class="clk"><span id="clk"></span><small id="pst"></small></div>
+<div class="ctl"><button id="b-p">❚❚</button><button id="b-1" class="on">x1</button><button id="b-15">x1.5</button><button id="b-2">x2</button><span></span><button id="b-zo">−</button><button id="b-zi">+</button><button id="b-fit">FIT MAP</button><button id="b-menu">☰</button></div></div>
+<canvas id="cv"></canvas><div id="hint">Select a unit (list, map or keys 1-6), then click the map to send it · drag to pan · wheel / pinch to zoom</div>
+<div id="incs"></div><div id="radio"></div><div id="units" hidden></div>
+<button id="ub">▸ SHOW UNITS</button><button id="callb"></button><div id="toasts"></div></div>
+<div id="modal"><div id="mbox"></div></div><div id="wm">Abhinibesh-fresher</div><script src="game.js"></script></body></html>
